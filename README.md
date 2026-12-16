@@ -56,6 +56,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/shreshth-j/leetcode-cpp/tree/master/0016-3sum-closest) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shreshth-j/leetcode-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/shreshth-j/leetcode-cpp/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/shreshth-j/leetcode-cpp/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/shreshth-j/leetcode-cpp/tree/master/0055-jump-game) |
@@ -121,6 +122,7 @@ To strengthen my Data Structures & Algorithms skills by consistently solving Lee
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/shreshth-j/leetcode-cpp/tree/master/0016-3sum-closest) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/shreshth-j/leetcode-cpp/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/shreshth-j/leetcode-cpp/tree/master/0042-trapping-rain-water) |
 | [0455-assign-cookies](https://github.com/shreshth-j/leetcode-cpp/tree/master/0455-assign-cookies) |
 ## Dynamic Programming
